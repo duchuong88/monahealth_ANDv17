@@ -1,4 +1,4 @@
-package vn.cservn2020;
+package monahealth.ezs;
 
 import org.junit.Test;
 

@@ -1,4 +1,4 @@
-package vn.cservn2020;
+package monahealth.ezs;
 
 import android.content.Context;
 import android.support.test.InstrumentationRegistry;
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getTargetContext();
 
-        assertEquals("vn.cservn202021", appContext.getPackageName());
+        assertEquals("monahealth.ezs21", appContext.getPackageName());
     }
 }
